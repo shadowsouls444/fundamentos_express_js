@@ -1,0 +1,1 @@
+Es un framework que no nos da una estructura ya hecha, sino que nos proporciona las funcionalidades y depende de nosotros cómo estructurar el proyecto.

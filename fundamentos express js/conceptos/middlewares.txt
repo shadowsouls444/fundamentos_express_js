@@ -1,0 +1,1 @@
+Un middleware es una función que se ejecuta entre la petición (request) y la respuesta (response) y puede modificar, validar, detener o continuar el flujo de la petición.
